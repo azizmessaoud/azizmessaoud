@@ -42,7 +42,15 @@ I build ML systems and test them against a baseline before I trust them.
 
 ### Certifications
 
-Oracle Cloud Infrastructure 2025 Data Science Professional · OCI 2025 AI Foundations · Microsoft Azure AI Fundamentals (AI-900 and AI-901) · Microsoft Azure Data Fundamentals (DP-900) · Databricks Generative AI · NVIDIA Fundamentals of Deep Learning · NVIDIA Introduction to Transformer-Based NLP · Samsung Innovation Campus
+- [Oracle Cloud Infrastructure 2025 Data Science Professional](https://catalog-education.oracle.com/ords/certview/sharebadge?id=1FBB758BADED7CB49AE091395139903D4B9D8463109AEBB0C2673FBC880253A9)
+- [Oracle Cloud Infrastructure 2025 AI Foundations](https://catalog-education.oracle.com/ords/certview/sharebadge?id=7DA2ADAE20E6DA7233E485DD34299A910811A034BC4E981DACF9118671A3544C)
+- [Microsoft Azure AI Fundamentals (AI-900 and AI-901)](https://learn.microsoft.com/fr-fr/users/azizmessaoud/credentials/1a2d218bd3b89433)
+- [Microsoft Azure Data Fundamentals (DP-900)](https://learn.microsoft.com/api/credentials/share/fr-fr/AZIZMESSAOUD/9170FFE9AD85882?sharingId)
+- [Databricks Generative AI](https://credentials.databricks.com/ed7432c9-7444-441d-992a-9c19e81acea9#acc.CiyAfHEW)
+- [NVIDIA Fundamentals of Deep Learning](https://learn.nvidia.com/certificates?id=ThehODKqTASFT20JoM1-4w)
+- [NVIDIA Introduction to Transformer-Based NLP](https://learn.nvidia.com/certificates?id=_2SSDT3sQLis1uAoAh2SNA)
+- [Kaggle Intermediate Machine Learning](https://www.kaggle.com/learn/certification/azizmessaoud2002/intermediate-machine-learning)
+- Samsung Innovation Campus
 
 Working toward: AWS Certified AI Practitioner · AWS Certified Machine Learning Engineer, Associate
 
