@@ -4,7 +4,7 @@
 
 # Aziz Messaoud
 
-**Data Science Engineering student at ESPRIT, Tunis · ML, document AI and RAG**
+**AI & Data Science Engineer · ESPRIT, Tunis · ML, document AI and RAG**
 
 I build ML systems and test them against a baseline before I trust them.
 
