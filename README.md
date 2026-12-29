@@ -32,18 +32,12 @@ I build ML systems and test them against a baseline before I trust them.
 
 ### Skills
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,r,sklearn,fastapi,docker,postgres,mysql,react,git,gitlab,linux&perline=11" alt="Python, R, scikit-learn, FastAPI, Docker, PostgreSQL, MySQL, React, Git, GitLab, Linux" />
-</p>
-
-| Area | What I use |
+| Area | Tools |
 | --- | --- |
-| **Machine learning** | Ranking models, anomaly detection, model evaluation with baselines and leakage-safe splits, scikit-learn, PySpark |
-| **NLP and LLMs** | Transformers, spaCy, RAG (BM25, dense retrieval, RRF), AI agents, LLM applications |
-| **Document AI** | Docling, RapidOCR, pdfplumber, extraction into structured fields |
-| **Data** | Python, SQL, R, Pandas, NumPy, PostgreSQL, MySQL, Qdrant, Power BI |
-| **Engineering** | FastAPI, REST APIs, Docker, Git, GitLab, CI/CD, automated testing, Linux |
-| **Simulation** | SUMO and TraCI for multi-agent traffic control |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,r,java,c,cpp,php,js,html,css&perline=9" alt="python,r,java,c,cpp,php,js,html,css" /><br>Also SQL |
+| **AI and ML** | <img src="https://skillicons.dev/icons?i=sklearn,opencv&perline=2" alt="sklearn,opencv" /><br>Ranking, anomaly detection, evaluation with baselines and leakage-safe splits, Transformers, spaCy, RAG (BM25, dense retrieval, RRF), AI agents, Docling and RapidOCR for document AI |
+| **Web and apps** | <img src="https://skillicons.dev/icons?i=fastapi,spring,angular,symfony,react,flutter&perline=6" alt="fastapi,spring,angular,symfony,react,flutter" /><br>REST APIs, .NET |
+| **Data and tools** | <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,gitlab,linux,vscode&perline=8" alt="postgres,mysql,docker,git,github,gitlab,linux,vscode" /><br>Qdrant, PySpark, Pandas, NumPy, Power BI, CI/CD, SUMO and TraCI |
 
 ### Certifications
 
