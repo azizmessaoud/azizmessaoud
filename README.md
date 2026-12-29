@@ -21,7 +21,7 @@ I build ML systems and test them against a baseline before I trust them.
 | [**FlyRank**](https://github.com/azizmessaoud/flyrank) | Ranks web pages by expected clicks so a team knows which to fix first (Random Forest) | **0.94 Precision@50** vs 0.76 for a rule-based baseline, on 1,583 pages from unseen clients · [paper](https://azizmessaoud.github.io/flyrank/paper/) |
 | [**TraffiX**](https://github.com/azizmessaoud/traffix) | Multi-agent traffic-light control for six real Tunis junctions in SUMO. One controller per light, every decision logged, and an explanation layer that cannot touch the lights | My part: the Synapse explanation layer and the master/supermaster hierarchy. ESPRIT project, team of 6 |
 | [**DeepFlow RAG lab**](https://github.com/azizmessaoud/deepflow-rag-lab) | A 2-hour hands-on workshop: build, test and break a RAG assistant, then tell retrieval failures from generation failures | Ran it for the DeepFlow AI club, 5 Dec 2026 |
-| [**Breast cancer ML**](https://github.com/azizmessaoud/breast-cancer-ml) | Modular pipeline: preprocessing, PCA, four models compared with cross-validation, small Flask demo | Wisconsin Diagnostic dataset |
+| [**Breast cancer ML**](https://github.com/azizmessaoud/breast-cancer-ml) | Modular pipeline: preprocessing, PCA, four models compared with cross-validation, small Flask demo | **0.938 recall** (4 of 64 cancers missed) and 0.977 accuracy with an MLP, on a held-out test set of 171 samples |
 | [**Portfolio site**](https://github.com/azizmessaoud/aws-superpower-portfolio) | My site on AWS Amplify, with a question box that answers only from my project evidence | Live |
 
 ### Experience
