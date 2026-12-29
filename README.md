@@ -13,6 +13,8 @@ I build ML systems and test them against a baseline before I trust them.
 [![Email](https://img.shields.io/badge/Email-aziz.messaoud%40esprit.tn-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aziz.messaoud@esprit.tn)
 [![Devpost](https://img.shields.io/badge/Devpost-azizmessaoud-003E54?style=flat-square&logo=devpost&logoColor=white)](https://devpost.com/azizmessaoud)
 [![Medium](https://img.shields.io/badge/Medium-@aziz.messaoud-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@aziz.messaoud)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-REBELLION2002-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/REBELLION2002)
+[![Kaggle](https://img.shields.io/badge/Kaggle-azizmessaoud2002-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/azizmessaoud2002)
 
 </div>
 
