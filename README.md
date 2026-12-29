@@ -37,7 +37,7 @@ I build ML systems and test them against a baseline before I trust them.
 | **Languages** | <img src="https://skillicons.dev/icons?i=python,r,java,c,cpp,php,js,html,css&perline=9" alt="python,r,java,c,cpp,php,js,html,css" /><br>Also SQL |
 | **AI and ML** | <img src="https://skillicons.dev/icons?i=sklearn,opencv&perline=2" alt="sklearn,opencv" /><br>Ranking, anomaly detection, evaluation with baselines and leakage-safe splits, Transformers, spaCy, RAG (BM25, dense retrieval, RRF), AI agents, Docling and RapidOCR for document AI |
 | **Web and apps** | <img src="https://skillicons.dev/icons?i=fastapi,spring,angular,symfony,react,flutter&perline=6" alt="fastapi,spring,angular,symfony,react,flutter" /><br>REST APIs, .NET |
-| **DevOps and MLOps** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions&perline=4" alt="docker,kubernetes,jenkins,githubactions" /><br>CI/CD pipelines, MLflow experiment tracking and model packaging, Prometheus and OpenTelemetry monitoring |
+| **DevOps and MLOps** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,grafana&perline=5" alt="docker,kubernetes,jenkins,githubactions,grafana" /><br>CI/CD pipelines, MLflow experiment tracking and model packaging, monitoring with Prometheus, Grafana and OpenTelemetry |
 | **Data and tools** | <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,gitlab,linux,vscode&perline=7" alt="postgres,mysql,git,github,gitlab,linux,vscode" /><br>Qdrant, PySpark, Pandas, NumPy, Power BI, SUMO and TraCI |
 
 ### Certifications
