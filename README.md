@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./ascii.svg" width="620" alt="ASCII portrait of Aziz Messaoud"/>
+
 # Aziz Messaoud
 
 **Data Science Engineering student at ESPRIT, Tunis · ML, document AI and RAG**
