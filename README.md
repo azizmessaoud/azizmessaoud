@@ -49,18 +49,14 @@ I build ML systems and test them against a baseline before I trust them.
 
 ### Certifications
 
-- [Oracle Cloud Infrastructure 2025 Data Science Professional](https://catalog-education.oracle.com/ords/certview/sharebadge?id=1FBB758BADED7CB49AE091395139903D4B9D8463109AEBB0C2673FBC880253A9)
-- [Oracle Cloud Infrastructure 2025 AI Foundations](https://catalog-education.oracle.com/ords/certview/sharebadge?id=7DA2ADAE20E6DA7233E485DD34299A910811A034BC4E981DACF9118671A3544C)
-- [Microsoft Azure AI Fundamentals (AI-900 and AI-901)](https://learn.microsoft.com/fr-fr/users/azizmessaoud/credentials/1a2d218bd3b89433)
-- [Microsoft Azure Data Fundamentals (DP-900)](https://learn.microsoft.com/fr-fr/users/azizmessaoud/credentials/9170ffe9ad85882)
-- [Databricks Generative AI](https://credentials.databricks.com/ed7432c9-7444-441d-992a-9c19e81acea9#acc.CiyAfHEW)
-- [NVIDIA Fundamentals of Deep Learning](https://learn.nvidia.com/certificates?id=ThehODKqTASFT20JoM1-4w)
-- [NVIDIA Getting Started with Deep Learning](https://learn.nvidia.com/certificates?id=eotempvJT_-jMSt2HqvJwg)
-- [NVIDIA Introduction to Transformer-Based NLP](https://learn.nvidia.com/certificates?id=_2SSDT3sQLis1uAoAh2SNA)
-- [Kaggle Intermediate Machine Learning](https://www.kaggle.com/learn/certification/azizmessaoud2002/intermediate-machine-learning)
-- Samsung Innovation Campus
-- [Soliya Connect Global Student Certificate](https://badges.parchment.eu/public/assertions/FsCTKOvmS4iU4tCAbMtQmQ?identity__email=aziz.messaoud@esprit.tn)
-- [freeCodeCamp Responsive Web Design](https://www.freecodecamp.org/certification/fcce45eeca7-ea7d-4032-9576-96c6203fcc9a/responsive-web-design)
+<p align="center">
+<a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=1FBB758BADED7CB49AE091395139903D4B9D8463109AEBB0C2673FBC880253A9"><img src="./certs/oci-data-science.svg" width="270" alt="Oracle Cloud Infrastructure 2025 Data Science Professional"/></a> <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=7DA2ADAE20E6DA7233E485DD34299A910811A034BC4E981DACF9118671A3544C"><img src="./certs/oci-ai-foundations.svg" width="270" alt="Oracle Cloud Infrastructure 2025 AI Foundations"/></a> <a href="https://learn.microsoft.com/fr-fr/users/azizmessaoud/credentials/1a2d218bd3b89433"><img src="./certs/azure-ai-fundamentals.svg" width="270" alt="Microsoft Azure AI Fundamentals (AI-900 and AI-901)"/></a><br>
+<a href="https://learn.microsoft.com/fr-fr/users/azizmessaoud/credentials/9170ffe9ad85882"><img src="./certs/azure-data-fundamentals.svg" width="270" alt="Microsoft Azure Data Fundamentals (DP-900)"/></a> <a href="https://credentials.databricks.com/ed7432c9-7444-441d-992a-9c19e81acea9#acc.CiyAfHEW"><img src="./certs/databricks-genai.svg" width="270" alt="Databricks Generative AI"/></a> <a href="https://learn.nvidia.com/certificates?id=ThehODKqTASFT20JoM1-4w"><img src="./certs/nvidia-fdl.svg" width="270" alt="NVIDIA Fundamentals of Deep Learning"/></a><br>
+<a href="https://learn.nvidia.com/certificates?id=eotempvJT_-jMSt2HqvJwg"><img src="./certs/nvidia-gsdl.svg" width="270" alt="NVIDIA Getting Started with Deep Learning"/></a> <a href="https://learn.nvidia.com/certificates?id=_2SSDT3sQLis1uAoAh2SNA"><img src="./certs/nvidia-nlp.svg" width="270" alt="NVIDIA Introduction to Transformer-Based NLP"/></a> <a href="https://www.kaggle.com/learn/certification/azizmessaoud2002/intermediate-machine-learning"><img src="./certs/kaggle-iml.svg" width="270" alt="Kaggle Intermediate Machine Learning"/></a><br>
+<img src="./certs/samsung-sic.svg" width="270" alt="Samsung Innovation Campus"/> <a href="https://badges.parchment.eu/public/assertions/FsCTKOvmS4iU4tCAbMtQmQ?identity__email=aziz.messaoud@esprit.tn"><img src="./certs/soliya-connect.svg" width="270" alt="Soliya Connect Global Student Certificate"/></a> <a href="https://www.freecodecamp.org/certification/fcce45eeca7-ea7d-4032-9576-96c6203fcc9a/responsive-web-design"><img src="./certs/fcc-rwd.svg" width="270" alt="freeCodeCamp Responsive Web Design"/></a><br>
+</p>
+
+<sub>Click a badge to open its official verification page (Samsung Innovation Campus has no online one).</sub>
 
 Working toward: AWS Certified AI Practitioner · AWS Certified Machine Learning Engineer, Associate
 
