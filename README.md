@@ -9,7 +9,8 @@
 I build ML systems and test them against a baseline before I trust them.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-azizmessaoud-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/azizmessaoud)
-[![Portfolio](https://img.shields.io/badge/Portfolio-visit-111827?style=flat-square&logo=amazonaws&logoColor=white)](https://main.d3j3qw8xj45viu.amplifyapp.com)
+[![X](https://img.shields.io/badge/X-@REBELLION2002-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/REBELLION2002)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-111827?style=flat-square&logo=amazonaws&logoColor=white)](https://main.d3j3qw8xj45viu.amplifyapp.com/)
 [![Email](https://img.shields.io/badge/Email-aziz.messaoud%40esprit.tn-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aziz.messaoud@esprit.tn)
 [![Devpost](https://img.shields.io/badge/Devpost-azizmessaoud-003E54?style=flat-square&logo=devpost&logoColor=white)](https://devpost.com/azizmessaoud)
 [![Medium](https://img.shields.io/badge/Medium-@aziz.messaoud-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@aziz.messaoud)
